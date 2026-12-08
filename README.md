@@ -4,6 +4,12 @@
 
 > 原作与作者署名：小红书 / GitHub **@SLIACO**
 
+## 在线体验
+
+**[打开 MedXmas-OPEN 网页演示](https://sliaco.github.io/MedXmas-OPEN/)**（GitHub Pages）
+
+首次部署后，GitHub Actions 会自动构建并发布 `main` 分支的更新。若链接暂时显示 404，请稍等部署完成，并确认仓库的 Pages 来源设置为 **GitHub Actions**。
+
 ## 功能
 
 - 移动端优先的医学教材书库，可搜索、筛选、收藏与自由加购。

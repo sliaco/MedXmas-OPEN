@@ -5,8 +5,8 @@
    ============================================================ */
 
 /* ---------- 字体 ---------- */
-@font-face{font-family:'MED Sans';src:url('/fonts/source-han-sans.woff') format('woff');font-weight:100 900;font-display:swap}
-@font-face{font-family:'MED Serif';src:url('/fonts/source-han-serif.woff') format('woff');font-weight:100 900;font-display:swap}
+@font-face{font-family:'MED Sans';src:url('../fonts/source-han-sans.woff') format('woff');font-weight:100 900;font-display:swap}
+@font-face{font-family:'MED Serif';src:url('../fonts/source-han-serif.woff') format('woff');font-weight:100 900;font-display:swap}
 
 /* ---------- 设计令牌（白天默认值） ---------- */
 :root{
@@ -262,7 +262,7 @@ input[type=range]{width:100%;accent-color:var(--pine);height:25px;margin:13px 0 
 .story-track i{display:block;height:100%;background:var(--red);transition:width .4s}
 .story-place{font-size:11px;color:var(--gold);letter-spacing:2px}
 .story-title{font-family:var(--font-serif);font-weight:400;font-size:clamp(24px,2.2vw,35px);margin:13px 0 20px;line-height:1.6;color:var(--heading)}
-.story-atlas{position:relative;background-image:url('/art/christmas-scenes.png');background-size:400% 200%;background-position:var(--atlas-x) var(--atlas-y);aspect-ratio:1/1;border-radius:5px;overflow:hidden;box-shadow:0 8px 20px #795d3020;border:1px solid var(--gold-2);max-height:420px}
+.story-atlas{position:relative;background-image:url('../art/christmas-scenes.png');background-size:400% 200%;background-position:var(--atlas-x) var(--atlas-y);aspect-ratio:1/1;border-radius:5px;overflow:hidden;box-shadow:0 8px 20px #795d3020;border:1px solid var(--gold-2);max-height:420px}
 .scene-hotspot{position:absolute;transform:translate(-50%,-50%);width:36px;height:36px;border-radius:50%;border:1px solid #fff3ce;background:#244c3de8;color:#fff;font:14px var(--font-italic);box-shadow:0 0 0 5px #fff7d244;cursor:pointer}
 .scene-hotspot.picked{background:var(--red);box-shadow:0 0 0 8px #fae4a172}
 .scene-hotspot:hover{background:#b17545}
